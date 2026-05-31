@@ -6,7 +6,7 @@ from aiogram.utils.media_group import MediaGroupBuilder
 import os
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(dotenv_path = tok.env)
 
 TOKEN = os.getenv("BOT_TOKEN")
 correct_answer = "зима"
